@@ -1,0 +1,102 @@
+.landing {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.hero,
+.section,
+.landing-nav,
+.landing footer {
+  width: 100%;
+}
+
+.main,
+.content,
+.panel,
+.dash-grid,
+.stat-grid,
+.detail-grid,
+.wizard {
+  min-width: 0;
+}
+
+.table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.table-scroll table {
+  min-width: 720px;
+}
+
+@media (max-width: 900px) {
+  .dash-grid,
+  .detail-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sidebar {
+    max-width: 86vw;
+  }
+
+  .content {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .landing-nav {
+    height: auto;
+    min-height: 76px;
+    gap: 18px;
+  }
+
+  .landing-nav > div {
+    gap: 10px;
+  }
+
+  .landing-nav .btn {
+    padding: 9px 11px;
+    font-size: 11px;
+  }
+
+  .logo small {
+    display: none;
+  }
+
+  .hero-card {
+    width: 100%;
+  }
+
+  .stat-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .page-header .btn {
+    width: 100%;
+  }
+
+  .filters .btn,
+  .track-card .btn,
+  .wizard-footer .btn {
+    width: 100%;
+  }
+
+  .wizard-footer {
+    gap: 10px;
+  }
+
+  .wizard-footer > * {
+    flex: 1;
+  }
+
+  .auth-side .logo {
+    align-self: flex-start;
+  }
+}
